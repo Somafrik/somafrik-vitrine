@@ -49,7 +49,7 @@ export function Header() {
               Se connecter
             </LinkButton>
             <LinkButton href={appUrls.register} variant="primary" size="md">
-              Creer un compte
+              Créer un compte
             </LinkButton>
           </div>
 
@@ -94,7 +94,7 @@ export function Header() {
                   Se connecter
                 </LinkButton>
                 <LinkButton href={appUrls.register} variant="primary" size="lg">
-                  Creer un compte
+                  Créer un compte
                 </LinkButton>
               </div>
             </nav>

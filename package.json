@@ -2,7 +2,7 @@
   "name": "somafrik-vitrine",
   "version": "0.1.0",
   "private": true,
-  "description": "Site vitrine de Somafrik - plateforme SaaS de gestion des etablissements scolaires",
+  "description": "Site vitrine de Somafrik - plateforme SaaS de gestion des établissements scolaires",
   "scripts": {
     "dev": "next dev",
     "build": "next build",

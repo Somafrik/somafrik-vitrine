@@ -4,53 +4,53 @@ import { siteConfig } from "@/content/site";
 import { buildMetadata } from "@/lib/seo";
 
 export const metadata: Metadata = buildMetadata({
-  title: "Politique de confidentialite",
+  title: "Politique de confidentialité",
   description:
-    "Politique de confidentialite de Somafrik : donnees collectees, finalites, conservation et droits.",
+    "Politique de confidentialité de Somafrik : données collectées, finalités, conservation et droits.",
   path: "/politique-confidentialite",
 });
 
 export default function ConfidentialitePage() {
   return (
-    <LegalLayout title="Politique de confidentialite" updatedAt="15 juillet 2026">
+    <LegalLayout title="Politique de confidentialité" updatedAt="15 juillet 2026">
       <section>
-        <h2>Donnees collectees</h2>
+        <h2>Données collectées</h2>
         <p>
-          Via le formulaire de contact, nous collectons uniquement les donnees necessaires au
-          traitement de votre demande : nom, adresse email, organisation (facultatif), type de
+          Via le formulaire de contact, nous collectons uniquement les données nécessaires au
+          traitement de votre demande : nom, adresse e-mail, organisation (facultatif), type de
           demande et contenu du message.
         </p>
       </section>
 
       <section>
-        <h2>Finalites</h2>
+        <h2>Finalités</h2>
         <ul>
-          <li>Repondre a vos demandes de contact, de support ou de partenariat.</li>
-          <li>Mesurer l&apos;audience du site de maniere agregee et anonyme.</li>
+          <li>Répondre à vos demandes de contact, de support ou de partenariat.</li>
+          <li>Mesurer l&apos;audience du site de manière agrégée et anonyme.</li>
         </ul>
       </section>
 
       <section>
         <h2>Conservation</h2>
         <p>
-          Les messages sont conserves le temps necessaire au traitement de la demande, puis archives
-          ou supprimes conformement a nos obligations legales.
+          Les messages sont conservés le temps nécessaire au traitement de la demande, puis archivés
+          ou supprimés conformément à nos obligations légales.
         </p>
       </section>
 
       <section>
         <h2>Partage</h2>
         <p>
-          Vos donnees ne sont ni vendues ni cedees. Elles peuvent etre traitees par nos prestataires
-          techniques (hebergement, envoi d&apos;emails) dans le strict cadre du service.
+          Vos données ne sont ni vendues ni cédées. Elles peuvent être traitées par nos prestataires
+          techniques (hébergement, envoi d&apos;e-mails) dans le strict cadre du service.
         </p>
       </section>
 
       <section>
         <h2>Vos droits</h2>
         <p>
-          Vous disposez d&apos;un droit d&apos;acces, de rectification, d&apos;effacement et
-          d&apos;opposition sur vos donnees. Pour l&apos;exercer, ecrivez a{" "}
+          Vous disposez d&apos;un droit d&apos;accès, de rectification, d&apos;effacement et
+          d&apos;opposition sur vos données. Pour l&apos;exercer, écrivez à{" "}
           <a href={`mailto:${siteConfig.contactEmail}`}>{siteConfig.contactEmail}</a>.
         </p>
       </section>

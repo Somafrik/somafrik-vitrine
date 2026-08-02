@@ -32,7 +32,7 @@ export default function ContactPage() {
               </dd>
             </div>
             <div>
-              <dt className="font-semibold text-ink">Reseaux sociaux</dt>
+              <dt className="font-semibold text-ink">Réseaux sociaux</dt>
               <dd className="mt-1 flex flex-wrap gap-x-4 gap-y-1">
                 {siteConfig.socials.map((s) => (
                   <a

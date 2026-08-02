@@ -23,7 +23,7 @@ const sora = Sora({
 export const metadata: Metadata = {
   metadataBase: new URL(siteConfig.url),
   ...buildMetadata({
-    title: "Gestion des etablissements scolaires",
+    title: "Gestion des établissements scolaires",
     description: siteConfig.shortDescription,
     path: "/",
   }),
