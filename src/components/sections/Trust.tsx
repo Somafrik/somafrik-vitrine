@@ -12,7 +12,7 @@ export function Trust() {
               Securite et separation des donnees
             </p>
             <h2 className="text-3xl font-bold text-white sm:text-4xl">
-              Concu pour plusieurs pays, plusieurs etablissements et plusieurs roles.
+              Concu pour plusieurs pays, plusieurs établissements et plusieurs roles.
             </h2>
           </div>
           <ul className="space-y-4">

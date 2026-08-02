@@ -6,9 +6,9 @@ import { CtaBanner } from "@/components/sections/CtaBanner";
 import { buildMetadata } from "@/lib/seo";
 
 export const metadata: Metadata = buildMetadata({
-  title: "Fonctionnalites",
+  title: "Fonctionnalités",
   description:
-    "Decouvrez les modules de Somafrik : gestion multi-etablissements, utilisateurs et roles, scolarite, finance, communication et rapports.",
+    "Découvrez les modules de Somafrik : gestion multi-établissements, utilisateurs et rôles, scolarité, finance, communication et rapports.",
   path: "/fonctionnalites",
 });
 
@@ -17,25 +17,25 @@ export default function FonctionnalitesPage() {
     <>
       <Section>
         <SectionTitle
-          eyebrow="Fonctionnalites"
-          title="Tout ce qu'il faut pour piloter un etablissement"
-          description="Somafrik reunit six modules complementaires, pensees pour un usage multi-pays et multi-etablissements avec des droits ajustables par role."
+          eyebrow="Fonctionnalités"
+          title="Tout ce qu’il faut pour piloter un établissement"
+          description="Somafrik réunit six modules complémentaires, pensés pour un usage multi-pays et multi-établissements, avec des droits ajustables par rôle."
         />
         <ModulesGrid />
       </Section>
 
       <Section className="bg-brand-50/40">
         <SectionTitle
-          eyebrow="Roles et permissions"
+          eyebrow="Rôles et permissions"
           title="Une matrice de droits configurable"
-          description="Le Superadmin ou l'administrateur d'etablissement definit precisement qui peut creer, consulter, modifier ou supprimer, role par role."
+          description="Le Superadmin ou l’administrateur d’établissement définit précisément qui peut créer, consulter, modifier ou supprimer, rôle par rôle."
         />
         <RolesGrid />
       </Section>
 
       <CtaBanner
         title="Envie de voir les modules en action ?"
-        description="Creez un compte ou demandez une demonstration adaptee a votre reseau scolaire."
+        description="Créez un compte ou demandez une démonstration adaptée à votre réseau scolaire."
       />
     </>
   );

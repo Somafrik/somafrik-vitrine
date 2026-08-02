@@ -18,8 +18,8 @@ export default function HomePage() {
       <Section id="modules">
         <SectionTitle
           eyebrow="Modules essentiels"
-          title="Un socle MVP pret pour l'exploitation scolaire"
-          description="Six modules complementaires pour couvrir l'ensemble de la vie de l'etablissement, du pilotage global jusqu'a la classe."
+          title="Une plateforme complète pour la gestion scolaire"
+          description="Six domaines complémentaires couvrent le pilotage des établissements, la scolarité, les finances, la communication et le suivi des données."
           center
         />
         <ModulesGrid />
@@ -27,7 +27,7 @@ export default function HomePage() {
 
       <Section className="bg-brand-50/40">
         <SectionTitle
-          eyebrow="Benefices"
+          eyebrow="Bénéfices"
           title="Ce que Somafrik change au quotidien"
           center
         />
@@ -36,9 +36,9 @@ export default function HomePage() {
 
       <Section>
         <SectionTitle
-          eyebrow="Acces par responsabilite"
-          title="Chaque acteur voit son tableau de bord metier"
-          description="Du Superadmin a l'eleve, chacun accede uniquement au perimetre qui le concerne."
+          eyebrow="Accès par responsabilité"
+          title="Chaque acteur dispose de son espace métier"
+          description="Du Superadmin à l’élève, chacun accède uniquement aux fonctions et aux données qui correspondent à son rôle."
           center
         />
         <RolesGrid />
@@ -46,8 +46,8 @@ export default function HomePage() {
 
       <Section className="bg-brand-50/40">
         <SectionTitle
-          eyebrow="Comment ca marche"
-          title="De la creation de l'etablissement au pilotage quotidien"
+          eyebrow="Comment ça marche"
+          title="De la création de l’établissement au pilotage quotidien"
           center
         />
         <Steps />
@@ -56,13 +56,19 @@ export default function HomePage() {
       <Trust />
 
       <Section>
-        <SectionTitle eyebrow="Questions frequentes" title="Vous vous demandez peut-etre..." center />
+        <SectionTitle
+          eyebrow="Questions fréquentes"
+          title="Vous vous demandez peut-être…"
+          center
+        />
+
         <div className="mx-auto max-w-3xl">
           <FaqList items={faq.slice(0, 4)} />
+
           <p className="mt-6 text-center text-sm text-ink-soft">
             Vous avez d&apos;autres questions ?{" "}
             <Link href="/faq" className="link-underline text-ink">
-              Consultez la FAQ complete
+              Consultez la FAQ complète
             </Link>
             .
           </p>

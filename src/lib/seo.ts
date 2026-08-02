@@ -2,7 +2,7 @@ import type { Metadata } from "next";
 import { siteConfig } from "@/content/site";
 
 const keywords = [
-  "gestion etablissement scolaire",
+  "gestion établissement scolaire",
   "logiciel gestion ecole",
   "ERP scolaire",
   "SaaS education Afrique",

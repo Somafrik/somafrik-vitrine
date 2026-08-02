@@ -4,8 +4,8 @@ import { Logo } from "@/components/ui/Logo";
 import { siteConfig, nav } from "@/content/site";
 
 const legalLinks = [
-  { label: "Mentions legales", href: "/mentions-legales" },
-  { label: "Politique de confidentialite", href: "/politique-confidentialite" },
+  { label: "Mentions légales", href: "/mentions-legales" },
+  { label: "Politique de confidentialité", href: "/politique-confidentialite" },
   { label: "Politique de cookies", href: "/politique-cookies" },
   { label: "Conditions d'utilisation", href: "/conditions-utilisation" },
 ];
@@ -85,9 +85,9 @@ export function Footer() {
 
         <div className="mt-12 flex flex-col items-start justify-between gap-4 border-t border-white/10 pt-6 text-sm text-brand-100/70 sm:flex-row sm:items-center">
           <p>
-            &copy; {new Date().getFullYear()} {siteConfig.name}. Tous droits reserves.
+            &copy; {new Date().getFullYear()} {siteConfig.name}. Tous droits réserves.
           </p>
-          <p>Plateforme SaaS de gestion des etablissements scolaires.</p>
+          <p>Plateforme SaaS de gestion des établissements scolaires.</p>
         </div>
       </Container>
     </footer>

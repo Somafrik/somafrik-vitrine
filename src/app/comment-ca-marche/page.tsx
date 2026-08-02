@@ -8,7 +8,7 @@ import { buildMetadata } from "@/lib/seo";
 export const metadata: Metadata = buildMetadata({
   title: "Comment ca marche",
   description:
-    "De la creation de l'etablissement au pilotage quotidien : decouvrez le parcours Somafrik en cinq etapes simples.",
+    "De la creation de l'établissement au pilotage quotidien : decouvrez le parcours Somafrik en cinq étapes simples.",
   path: "/comment-ca-marche",
 });
 
@@ -18,8 +18,8 @@ export default function CommentCaMarchePage() {
       <Section>
         <SectionTitle
           eyebrow="Comment ca marche"
-          title="Un demarrage en cinq etapes"
-          description="Somafrik s'adapte a l'organisation de votre reseau scolaire, de la mise en place jusqu'au suivi des indicateurs."
+          title="Un demarrage en cinq étapes"
+          description="Somafrik s'adapte à l'organisation de votre réseau scolaire, de la mise en place jusqu'au suivi des indicateurs."
         />
         <Steps />
       </Section>

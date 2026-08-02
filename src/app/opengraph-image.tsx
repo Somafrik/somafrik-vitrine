@@ -2,7 +2,7 @@ import { ImageResponse } from "next/og";
 import { siteConfig } from "@/content/site";
 
 export const runtime = "edge";
-export const alt = "Somafrik - gestion des etablissements scolaires";
+export const alt = "Somafrik - gestion des établissements scolaires";
 export const size = { width: 1200, height: 630 };
 export const contentType = "image/png";
 
@@ -43,10 +43,10 @@ export default function OpengraphImage() {
 
         <div style={{ display: "flex", flexDirection: "column", gap: "24px" }}>
           <div style={{ fontSize: "60px", fontWeight: 700, lineHeight: 1.1 }}>
-            La plateforme qui simplifie la gestion de votre etablissement scolaire
+            La plateforme qui simplifie la gestion de votre établissement scolaire
           </div>
           <div style={{ fontSize: "30px", color: "#bfdbfe" }}>
-            SaaS multi-pays et multi-etablissements
+            SaaS multi-pays et multi-établissements
           </div>
         </div>
       </div>
